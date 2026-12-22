@@ -30,7 +30,7 @@ public class SulaNithinKumar implements FullStackDeveloper {
 
 | Area | Skills |
 |---|---|
-| Languages | <img src="https://skillicons.dev/icons?i=java,python,js" alt="Java, Python, JavaScript ES6+" /> <br> Java Python JavaScript |
+| Languages | <img src="https://skillicons.dev/icons?i=java,python,js" alt="Java, Python, JavaScript ES6+" /> <br> Java    Python    JavaScript |
 | Frontend | <img src="https://skillicons.dev/icons?i=html,css,react,redux" alt="HTML5, CSS3, React, Redux" /> |
 | Backend | <img src="https://skillicons.dev/icons?i=spring,hibernate" alt="Spring Boot, Hibernate" /> <br> JDBC |
 | Databases | <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL, MongoDB" /> |
