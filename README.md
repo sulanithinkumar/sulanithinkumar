@@ -57,11 +57,11 @@ public class SulaNithinKumar implements FullStackDeveloper {
 <!--REPOS:START-->
 | Repository | Description | Language |
 |---|---|---|
+| [Placement-Drive-Management-System](https://github.com/sulanithinkumar/Placement-Drive-Management-System) | - | - |
 | [Java-MySQL-Database-Management](https://github.com/sulanithinkumar/Java-MySQL-Database-Management) | A console-based Java application using JDBC to manage MySQL databases and tables with CRUD operations. Uses manually added MySQL Connector/J without Maven. | Java |
 | [Placement-eligibility-decision-engine](https://github.com/sulanithinkumar/Placement-eligibility-decision-engine) | - | Java |
 | [Employee-Payroll-Management-System](https://github.com/sulanithinkumar/Employee-Payroll-Management-System) | - | Java |
 | [College_Management_System](https://github.com/sulanithinkumar/College_Management_System) | - | - |
-| [Bank-Management-System](https://github.com/sulanithinkumar/Bank-Management-System) | - | Java |
 <!--REPOS:END-->
 
 ## 📚 Practice
@@ -71,7 +71,7 @@ public class SulaNithinKumar implements FullStackDeveloper {
 ## 📊 GitHub Activity
 
 <!--STATS:START-->
-**Public repositories:** 12 · **Stars:** 4 · **Followers:** 0
+**Public repositories:** 13 · **Stars:** 4 · **Followers:** 0
 <!--STATS:END-->
 
 <div align="center">
